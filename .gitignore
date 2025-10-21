@@ -1,0 +1,87 @@
+# ROS 2 Build artifacts
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+*.egg-info/
+.eggs/
+dist/
+
+# Maps (generated at runtime)
+maps/*.pgm
+maps/*.yaml
+
+# Machine Learning Models
+*.pth
+*.pt
+*.ckpt
+*.h5
+
+# Performance Logs
+*.csv
+*.log
+performance_log_*.csv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Gazebo
+.gazebo/
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Compiled files
+*.pyc
+*.o
+*.so
+
+# ROS specific
+CATKIN_IGNORE
+
+# Documentation builds
+docs/_build/
+*.pdf
+
+# Temporary files
+*.tmp
+.cache/
+
+# OS specific
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Test results
+.pytest_cache/
+htmlcov/
+.coverage
+*.cover
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# ROS bags
+*.bag
+*.db3
+
+# Custom
+scratch/
+experiments/
+old/
